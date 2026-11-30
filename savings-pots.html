@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUPIQ | Savings Pots</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <img src="assets/logo.png" alt="RUPIQ Logo">
+            <div>
+                <h1>rupiq</h1>
+                <p>Smart Money. Smarter Future.</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html" class="nav-link">⌂ Dashboard</a>
+            <a href="savings-pots.html" class="nav-link active">🐷 Savings Pots</a>
+            <a href="#" class="nav-link">📊 Investments</a>
+            <a href="#" class="nav-link">⇄ Transactions</a>
+            <a href="#" class="nav-link">◎ Goals</a>
+            <a href="#" class="nav-link">♙ Profile</a>
+            <a href="#" class="nav-link">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">🌱</div>
+            <h3>Grow your wealth with RUPIQ</h3>
+            <a href="index.html" class="primary-btn">
+                Start Investing →
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text"
+                    placeholder="Search transactions, goals...">
+            </div>
+
+            <div class="user-info">
+                <span class="notification">🔔</span>
+                <div class="avatar">D</div>
+            </div>
+
+        </header>
+
+        <!-- PAGE TITLE -->
+        <section class="welcome-section">
+            <div>
+                <h2>Savings Pots</h2>
+                <p>Manage your goal-based savings</p>
+            </div>
+
+            <div class="date-display">▣ 30 Nov 2026</div>
+        </section>
+
+        <!-- TOTAL SAVINGS AND CREATE FORM -->
+        <section class="pots-top-grid">
+
+            <div class="summary-card total-pots-card">
+
+                <div class="card-heading">
+                    <h3>Total Saved in Pots</h3>
+
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <h1 class="private">₹75,000.00</h1>
+
+                <p class="positive">
+                    +₹12,500 <span>vs last month</span>
+                </p>
+
+                <p class="pots-subtitle">
+                    3 Active Pots • ₹2,20,000 Total Goal
+                </p>
+
+                <div class="piggy-bank">🐷</div>
+
+            </div>
+
+            <!-- CREATE NEW POT -->
+            <div class="content-card create-pot-card">
+
+                <h3>Create New Pot</h3>
+
+                <form>
+
+                    <label for="pot-name">Pot Name</label>
+                    <input type="text"
+                        id="pot-name"
+                        placeholder="e.g., Emergency Fund">
+
+                    <label for="target-amount">
+                        Target Goal Amount
+                    </label>
+                    <input type="number"
+                        id="target-amount"
+                        placeholder="₹ 50,000">
+
+                    <label for="monthly-amount">
+                        Monthly Contribution (Optional)
+                    </label>
+                    <input type="number"
+                        id="monthly-amount"
+                        placeholder="₹ 5,000">
+
+                    <div class="form-actions">
+                        <button type="reset" class="cancel-btn">
+                            Cancel
+                        </button>
+
+                        <button type="button" class="primary-btn">
+                            + Create Pot
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- SAVINGS POT CARDS -->
+        <section class="pots-grid">
+
+            <!-- EMERGENCY FUND -->
+            <div class="content-card pot-card">
+
+                <div class="pot-heading">
+                    <span class="pot-icon emergency-icon">🐷</span>
+
+                    <h3>Emergency Fund</h3>
+
+                    <span class="status-badge">On Track</span>
+
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <div class="pot-amounts">
+                    <h2 class="private">₹35,000/₹50,000</h2>
+                </div>
+
+                <div class="progress-info">
+                    <div class="progress-bar emergency-progress">
+                        <div style="width:70%"></div>
+                    </div>
+                    <span>70% Achieved</span>
+                </div>
+
+                <div class="pot-divider"></div>
+
+                <div class="pot-footer">
+                    <div>
+                        <p>Auto-SIP: <span class="private">₹5,000</span>/mo</p>
+                        <p>Last added: ₹5,000 on 26 Nov</p>
+                    </div>
+
+                    <button type="button" class="outline-btn">
+                        Add Money
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- GOA TRIP -->
+            <div class="content-card pot-card">
+
+                <div class="pot-heading">
+                    <span class="pot-icon travel-icon">✈</span>
+
+                    <h3>Goa Trip</h3>
+
+                    <span class="status-badge">On Track</span>
+
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <div class="pot-amounts">
+                    <h2 class="private">₹15,000/₹30,000</h2>
+                </div>
+
+                <div class="progress-info">
+                    <div class="progress-bar travel-progress">
+                        <div style="width:60%"></div>
+                    </div>
+                    <span>60% Achieved</span>
+                </div>
+
+                <div class="pot-divider"></div>
+
+                <div class="pot-footer">
+                    <div>
+                        <p>Auto-SIP: <span class="private">₹4,000</span>/mo</p>
+                        <p>Last added: ₹4,000 on 24 Nov</p>
+                    </div>
+
+                    <button type="button" class="outline-btn">
+                        Add Money
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- NEW LAPTOP -->
+            <div class="content-card pot-card">
+
+                <div class="pot-heading">
+                    <span class="pot-icon laptop-icon">▣</span>
+
+                    <h3>New Laptop</h3>
+
+                    <span class="status-badge started">Started</span>
+
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <div class="pot-amounts">
+                    <h2 class="private">₹20,000/₹1,20,000</h2>
+                </div>
+
+                <div class="progress-info">
+                    <div class="progress-bar laptop-progress">
+                        <div style="width:8%"></div>
+                    </div>
+                    <span>8% Achieved</span>
+                </div>
+
+                <div class="pot-divider"></div>
+
+                <div class="pot-footer">
+                    <div>
+                        <p>Auto-SIP: <span class="private">₹3,000</span>/mo</p>
+                        <p>Last added: ₹3,000 on 18 Nov</p>
+                    </div>
+
+                    <button type="button" class="outline-btn">
+                        Add Money
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RECENT ACTIVITY -->
+        <section class="bottom-grid">
+
+            <div class="content-card activity-card">
+
+                <h3>Recent Pot Activity</h3>
+
+                <div class="activity-item">
+                    <p>Auto-SIP to Emergency Fund</p>
+                    <strong class="positive">+₹5,000</strong>
+                    <span>26 Nov · Completed</span>
+                </div>
+
+                <div class="activity-item">
+                    <p>Manual Transfer to Goa Trip</p>
+                    <strong class="positive">+₹2,500</strong>
+                    <span>24 Nov · Completed</span>
+                </div>
+
+                <div class="activity-item">
+                    <p>Auto-SIP to New Laptop</p>
+                    <strong class="positive">+₹3,000</strong>
+                    <span>18 Nov · Completed</span>
+                </div>
+
+            </div>
+
+            <!-- POT ANALYTICS -->
+            <div class="content-card pot-analytics">
+
+                <h3>Pot Analytics</h3>
+
+                <div class="analytics-promo">
+                    <span>↔</span>
+                    <h3>Automatic Savings</h3>
+                    <p>Enable Auto Top-Up and add money to your pots automatically.</p>
+                    <button class="primary-btn">Set Up Auto Top-Up →</button>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

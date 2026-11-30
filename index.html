@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUPIQ | Dashboard</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    
+<aside class="sidebar">
+
+    <div class="brand">
+        <img src="logo.png" alt="RUPIQ Logo">
+        <div>
+            <h1>rupiq</h1>
+            <p>Smart Money. Smarter Future.</p>
+        </div>
+    </div>
+
+    <nav class="navigation">
+
+        <a href="index.html" class="nav-link active">
+            <span class="nav-icon">▦</span>
+            <span class="nav-text">Dashboard</span>
+        </a>
+
+        <a href="savings-pots.html" class="nav-link">
+            <span class="nav-icon">♧</span>
+            <span class="nav-text">Savings Pots</span>
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="nav-icon">↗</span>
+            <span class="nav-text">Investments</span>
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="nav-icon">⇄</span>
+            <span class="nav-text">Transactions</span>
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="nav-icon">◎</span>
+            <span class="nav-text">Goals</span>
+        </a>
+
+        <a href="#" class="nav-link nav-separator">
+            <span class="nav-icon">♙</span>
+            <span class="nav-text">Profile</span>
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="nav-icon">⚙</span>
+            <span class="nav-text">Settings</span>
+        </a>
+
+    </nav>
+
+    <div class="sidebar-promo">
+        <div class="promo-icon">🌱</div>
+        <h3>Grow your wealth with RUPIQ</h3>
+        <a href="savings-pots.html" class="primary-btn">
+            Start Investing →
+        </a>
+    </div>
+
+</aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text"
+                    placeholder="Search transactions, goals...">
+            </div>
+
+            <div class="user-info">
+                <span class="notification">🔔</span>
+                <div class="avatar">D</div>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <h2>Good Evening, Divyanshi! ✨</h2>
+                <p>Here's your financial overview for today</p>
+            </div>
+            <div class="date-display">▣ 30 Nov 2026</div>
+        </section>
+
+        <!-- SUMMARY CARDS -->
+        <section class="summary-grid">
+
+            <div class="summary-card balance-card">
+                <div class="card-heading">
+                    <h3>Total Balance</h3>
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <h1 class="private">₹1,85,000.00</h1>
+                <p class="positive">↑ +5.2% <span>vs last month</span></p>
+            </div>
+
+             
+            <div class="summary-card">
+                <div class="card-heading">
+                    <h3>Savings Pots</h3>
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <h1 class="private">₹75,000</h1>
+                <p>3 Active Pots</p>
+
+                <a href="savings-pots.html" class="card-link">
+                    View Pots →
+                </a>
+            </div>
+
+
+            <!-- SIP OVERVIEW -->
+            <div class="summary-card sip-card">
+                <div class="card-heading">
+                    <h3>📊 My SIP Overview</h3>
+                    <label class="privacy-control">
+                        <input type="checkbox">
+                        <span>◉</span>
+                    </label>
+                </div>
+
+                <div class="sip-grid">
+                    <div>
+                        <p>Total Invested</p>
+                        <h2 class="private">₹60,000</h2>
+                    </div>
+
+                    <div>
+                        <p>Today's Return</p>
+                        <h2 class="positive private">+₹250</h2>
+                    </div>
+
+                    <div>
+                        <p>Total Returns</p>
+                        <h2 class="positive private">+₹4,500</h2>
+                    </div>
+
+                    <div>
+                        <p>Current SIP Value</p>
+                        <h2 class="private">₹64,500</h2>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ANALYTICS AND GOALS -->
+        <section class="dashboard-grid">
+
+            <div class="content-card analytics-card">
+                <div class="section-heading">
+                    <h3>📈 Spending Analytics</h3>
+                    <span>This Month⌄</span>
+                </div>
+
+                <div class="analytics-content">
+                    <div class="donut-chart">
+                        <div class="chart-center">
+                            <h3>₹42,500</h3>
+                            <p>Total Spent</p>
+                        </div>
+                    </div>
+
+                    <div class="expense-list">
+                        <p>🟣 Shopping <span>34%</span></p>
+                        <p>🩷 Food & Dining <span>28%</span></p>
+                        <p>🔵 Travel <span>20%</span></p>
+                        <p>🟡 Others <span>18%</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card goals-card">
+                <div class="section-heading">
+                    <h3>◎ Your Savings Goals</h3>
+                    <a href="savings-pots.html">View All →</a>
+                </div>
+
+                <div class="goal-item">
+                    <span class="goal-icon">✈</span>
+                    <div class="goal-details">
+                        <h4>Goa Trip</h4>
+                        <p>₹30,000 / ₹50,000</p>
+                        <div class="progress-bar">
+                            <div style="width:60%"></div>
+                        </div>
+                    </div>
+                    <span>60%</span>
+                </div>
+
+                <div class="goal-item">
+                    <span class="goal-icon">💻</span>
+                    <div class="goal-details">
+                        <h4>New Laptop</h4>
+                        <p>₹0 / ₹1,20,000</p>
+                        <div class="progress-bar">
+                            <div style="width:0%"></div>
+                        </div>
+                    </div>
+                    <span>0%</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RECENT TRANSACTIONS -->
+        <section class="bottom-grid">
+
+            <div class="content-card transactions-card">
+                <div class="section-heading">
+                    <h3>◷ Recent Transactions</h3>
+                    <a href="#">View All →</a>
+                </div>
+
+                <div class="transaction-item">
+                    <span class="transaction-icon">↗</span>
+                    <div>
+                        <h4>SIP Investment</h4>
+                        <p>30 Nov 2026 · Auto Debit</p>
+                    </div>
+                    <strong class="negative">- ₹5,000</strong>
+                </div>
+
+                <div class="transaction-item">
+                    <span class="transaction-icon">🛒</span>
+                    <div>
+                        <h4>Amazon</h4>
+                        <p>29 Nov 2026</p>
+                    </div>
+                    <strong class="negative">- ₹2,499</strong>
+                </div>
+
+                <div class="transaction-item">
+                    <span class="transaction-icon">＋</span>
+                    <div>
+                        <h4>Received from UPI</h4>
+                        <p>28 Nov 2026</p>
+                    </div>
+                    <strong class="positive">+ ₹8,000</strong>
+                </div>
+            </div>
+
+            <div class="investment-banner">
+                <h2>Invest Today,<br>Secure Tomorrow</h2>
+                <p>Start your investment journey<br>with RUPIQ</p>
+                <a href="#" class="dark-btn">Explore Investments →</a>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
